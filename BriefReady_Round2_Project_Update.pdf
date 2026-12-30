@@ -1,0 +1,183 @@
+%PDF-1.4
+%BriefReady
+1 0 obj
+<< /Type /Catalog /Pages 2 0 R >>
+endobj
+2 0 obj
+<< /Type /Pages /Kids [5 0 R 7 0 R] /Count 2 >>
+endobj
+3 0 obj
+<< /Type /Font /Subtype /Type1 /BaseFont /Helvetica >>
+endobj
+4 0 obj
+<< /Type /Font /Subtype /Type1 /BaseFont /Helvetica-Bold >>
+endobj
+5 0 obj
+<< /Type /Page /Parent 2 0 R /MediaBox [0 0 595 842] /Resources << /Font << /F1 3 0 R /F2 4 0 R >> >> /Contents 6 0 R >>
+endobj
+6 0 obj
+<< /Length 2892 >>
+stream
+0.12 0.48 0.44 rg
+BT /F2 9 Tf 48 798 Td (BRIEFREADY  /  ROUND 2 PRODUCT UPDATE) Tj ET
+0.12 0.17 0.16 rg
+BT /F2 28 Tf 48 755 Td (From vague request to ready brief.) Tj ET
+0.39 0.45 0.43 rg
+BT /F1 14 Tf 48 711 Td (A working, review-first website brief builder) Tj ET
+0.12 0.48 0.44 rg
+0.12 0.48 0.44 RG 0.8 w 48 688 m 547 688 l S
+BT /F2 8 Tf 48 673 Td (TEAM CODER  |  PARUL SHARMA  |  SOLO PARTICIPANT  |  ECE, IGDTUW) Tj ET
+0.20 0.25 0.24 rg
+BT /F1 9.5 Tf 48 649 Td (BriefReady helps freelancers, student teams, and small agencies turn a client website request into) Tj ET
+0.20 0.25 0.24 rg
+BT /F1 9.5 Tf 48 635 Td (a draft they can review before work begins. It shows details supported by the client words, calls) Tj ET
+0.20 0.25 0.24 rg
+BT /F1 9.5 Tf 48 621 Td (out unclear language, surfaces missing decisions, and prepares focused questions.) Tj ET
+0.08 0.45 0.40 rg
+BT /F2 12 Tf 48 599 Td (The working flow) Tj ET
+0.20 0.25 0.24 rg
+BT /F1 9.5 Tf 48 579 Td (1. Paste a client request and select a website project type.  2. Review supported details beside) Tj ET
+0.20 0.25 0.24 rg
+BT /F1 9.5 Tf 48 565 Td (source wording and edit the draft.  3. Track pages, features, content ownership, date, budget, and) Tj ET
+0.20 0.25 0.24 rg
+BT /F1 9.5 Tf 48 551 Td (definition of done.  4. Edit up to five client questions, copy the brief, or save it as PDF.) Tj ET
+0.08 0.45 0.40 rg
+BT /F2 12 Tf 48 529 Td (Example: bakery website) Tj ET
+0.20 0.25 0.24 rg
+BT /F1 9.5 Tf 48 509 Td (Request: "Need a website for my bakery, something modern, by next month. Should take orders.") Tj ET
+0.20 0.25 0.24 rg
+BT /F1 9.5 Tf 48 495 Td (Supported items include website project, bakery business, and order-taking capability, each shown) Tj ET
+0.20 0.25 0.24 rg
+BT /F1 9.5 Tf 48 481 Td (with source wording. "Modern" is surfaced as an unclear design direction. Exact launch date,) Tj ET
+0.20 0.25 0.24 rg
+BT /F1 9.5 Tf 48 467 Td (pages, content owner, budget, and acceptance criteria remain open.) Tj ET
+0.92 0.96 0.94 rg
+48 411 499 44 re f
+0.08 0.45 0.40 RG 3 w 48 411 m 48 455 l S
+0.12 0.17 0.16 rg
+BT /F1 9.5 Tf 60 449 Td (Judge demo: Open the site, click "Try bakery sample," edit a question or checklist, then) Tj ET
+BT /F1 9.5 Tf 60 436 Td (copy the brief or choose "Save as PDF." No account or walkthrough is needed.) Tj ET
+0.08 0.45 0.40 rg
+BT /F2 12 Tf 48 391 Td (Core product principle) Tj ET
+0.20 0.25 0.24 rg
+BT /F1 9.5 Tf 48 371 Td (A matching phrase is evidence, not proof of intent. BriefReady keeps the user in control: vague) Tj ET
+0.20 0.25 0.24 rg
+BT /F1 9.5 Tf 48 357 Td (wording is flagged, the original request remains visible, and the draft must be reviewed with the) Tj ET
+0.20 0.25 0.24 rg
+BT /F1 9.5 Tf 48 343 Td (client.) Tj ET
+0.84 0.88 0.85 RG 0.5 w 48 35 m 547 35 l S
+0.45 0.50 0.48 rg
+BT /F1 8 Tf 48 21 Td (BriefReady  |  Team CODER  |  Round 2) Tj ET
+BT /F1 8 Tf 530 21 Td (1) Tj ET
+endstream
+endobj
+7 0 obj
+<< /Type /Page /Parent 2 0 R /MediaBox [0 0 595 842] /Resources << /Font << /F1 3 0 R /F2 4 0 R >> >> /Contents 8 0 R >>
+endobj
+8 0 obj
+<< /Length 4487 >>
+stream
+0.12 0.48 0.44 rg
+BT /F2 9 Tf 48 798 Td (BRIEFREADY  /  BUILD DETAILS) Tj ET
+0.12 0.17 0.16 rg
+BT /F2 24 Tf 48 755 Td (What works in this MVP) Tj ET
+0.84 0.88 0.85 RG 0.5 w 48 713 m 547 713 l S
+0.12 0.48 0.44 rg
+BT /F2 9 Tf 48 700 Td (Request input) Tj ET
+0.20 0.25 0.24 rg
+BT /F1 9 Tf 210 700 Td (Paste a message and select Website, Landing page, E-commerce, or Portfolio.) Tj ET
+0.84 0.88 0.85 RG 0.5 w 48 682 m 547 682 l S
+0.12 0.48 0.44 rg
+BT /F2 9 Tf 48 669 Td (Evidence-linked draft) Tj ET
+0.20 0.25 0.24 rg
+BT /F1 9 Tf 210 669 Td (Conservative phrase matching finds a small set of project, business, and) Tj ET
+0.20 0.25 0.24 rg
+BT /F1 9 Tf 210 657 Td (feature terms. Each confirmed item displays source wording.) Tj ET
+0.84 0.88 0.85 RG 0.5 w 48 639 m 547 639 l S
+0.12 0.48 0.44 rg
+BT /F2 9 Tf 48 626 Td (Unclear wording) Tj ET
+0.20 0.25 0.24 rg
+BT /F1 9 Tf 210 626 Td (Common design adjectives are marked for clarification rather than converted) Tj ET
+0.20 0.25 0.24 rg
+BT /F1 9 Tf 210 614 Td (into invented requirements.) Tj ET
+0.84 0.88 0.85 RG 0.5 w 48 596 m 547 596 l S
+0.12 0.48 0.44 rg
+BT /F2 9 Tf 48 583 Td (Missing-detail checklist) Tj ET
+0.20 0.25 0.24 rg
+BT /F1 9 Tf 210 583 Td (Pages, features, content ownership, deadline, budget, and definition of) Tj ET
+0.20 0.25 0.24 rg
+BT /F1 9 Tf 210 571 Td (done.) Tj ET
+0.84 0.88 0.85 RG 0.5 w 48 553 m 547 553 l S
+0.12 0.48 0.44 rg
+BT /F2 9 Tf 48 540 Td (Ranked questions) Tj ET
+0.20 0.25 0.24 rg
+BT /F1 9 Tf 210 540 Td (Up to five editable questions put feature and page decisions first,) Tj ET
+0.20 0.25 0.24 rg
+BT /F1 9 Tf 210 528 Td (followed by schedule and project details.) Tj ET
+0.84 0.88 0.85 RG 0.5 w 48 510 m 547 510 l S
+0.12 0.48 0.44 rg
+BT /F2 9 Tf 48 497 Td (Review and output) Tj ET
+0.20 0.25 0.24 rg
+BT /F1 9 Tf 210 497 Td (Inline editing, clipboard copy, browser print-to-PDF, and a sample request.) Tj ET
+0.08 0.45 0.40 rg
+BT /F2 12 Tf 48 479 Td (Technology and implementation) Tj ET
+0.20 0.25 0.24 rg
+BT /F1 9.5 Tf 48 459 Td (Single-page HTML, CSS, and vanilla JavaScript. No build step, account, backend, API key, or) Tj ET
+0.20 0.25 0.24 rg
+BT /F1 9.5 Tf 48 445 Td (external service. Request text is held only in the current browser page. PDF export uses the) Tj ET
+0.20 0.25 0.24 rg
+BT /F1 9.5 Tf 48 431 Td (browser print dialog.) Tj ET
+0.08 0.45 0.40 rg
+BT /F2 12 Tf 48 409 Td (Changes from the Round 1 plan) Tj ET
+0.20 0.25 0.24 rg
+BT /F1 9.5 Tf 48 389 Td (Swapped the proposed Next.js, LLM, Zod, and Supabase stack for a static browser MVP. Replaced AI) Tj ET
+0.20 0.25 0.24 rg
+BT /F1 9.5 Tf 48 375 Td (extraction with conservative local phrase matching, which is inspectable but has limited coverage.) Tj ET
+0.20 0.25 0.24 rg
+BT /F1 9.5 Tf 48 361 Td (Deferred persistence, reply merge, and automated contradiction handling. Added a bakery sample and) Tj ET
+0.20 0.25 0.24 rg
+BT /F1 9.5 Tf 48 347 Td (PDF export for judge evaluation.) Tj ET
+0.08 0.45 0.40 rg
+BT /F2 12 Tf 48 325 Td (Three major Round 3 improvements) Tj ET
+0.20 0.25 0.24 rg
+BT /F1 9.5 Tf 48 305 Td (1. Validated extraction: add a server-side LLM route with structured schema validation and exact) Tj ET
+0.20 0.25 0.24 rg
+BT /F1 9.5 Tf 48 291 Td (normalized quote matching; unsupported claims become unclear and user approval stays required.) Tj ET
+0.20 0.25 0.24 rg
+BT /F1 9.5 Tf 48 273 Td (2. Reply and conflict workflow: re-analyze client replies, keep brief versions, and show) Tj ET
+0.20 0.25 0.24 rg
+BT /F1 9.5 Tf 48 259 Td (contradictions for explicit resolution instead of silently overwriting details.) Tj ET
+0.20 0.25 0.24 rg
+BT /F1 9.5 Tf 48 241 Td (3. Client confirmation: add persistent, shareable briefs with a consent-based client confirmation) Tj ET
+0.20 0.25 0.24 rg
+BT /F1 9.5 Tf 48 227 Td (link and exportable approved PDF.) Tj ET
+0.08 0.45 0.40 rg
+BT /F2 12 Tf 48 205 Td (Current limits and next delivery step) Tj ET
+0.20 0.25 0.24 rg
+BT /F1 9.5 Tf 48 185 Td (The parser recognizes only a small set of terms. Checklist completion is user-controlled and edits) Tj ET
+0.20 0.25 0.24 rg
+BT /F1 9.5 Tf 48 171 Td (are not retained after refresh. The app can deploy as a static site; a public working link and) Tj ET
+0.20 0.25 0.24 rg
+BT /F1 9.5 Tf 48 157 Td (repository link still need to be created and verified in a private window before submission.) Tj ET
+0.84 0.88 0.85 RG 0.5 w 48 35 m 547 35 l S
+0.45 0.50 0.48 rg
+BT /F1 8 Tf 48 21 Td (BriefReady  |  Team CODER  |  Round 2) Tj ET
+BT /F1 8 Tf 530 21 Td (2) Tj ET
+endstream
+endobj
+xref
+0 9
+0000000000 65535 f 
+0000000021 00000 n 
+0000000070 00000 n 
+0000000133 00000 n 
+0000000203 00000 n 
+0000000278 00000 n 
+0000000414 00000 n 
+0000003358 00000 n 
+0000003494 00000 n 
+trailer
+<< /Size 9 /Root 1 0 R >>
+startxref
+8033
+%%EOF
